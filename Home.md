@@ -15,16 +15,16 @@ You will first be led to the configuration window as shown. The specific functio
 After completing the settings, hit save configuration and then you would be able to select the task you want to perform.
 
 ## Data Collection Window
-<src="https://github.com/user-attachments/assets/c0828626-b8e3-46af-aabb-d10008e21c48" />
+<img src="https://github.com/user-attachments/assets/c0828626-b8e3-46af-aabb-d10008e21c48" />
 
 All windows contain 4 zones: Media Player Zone, Timeline / Progress Bar Zone, Function Bar Zone and Eye Tracking Monitoring Zone. For more information, please see the tutorial paper. But in short, in the event segmentation task, the participants can use their keyboard to segment event boundaries and give a text label to each event. in this task.
 
-<src="https://github.com/user-attachments/assets/cc8cbd65-2bb8-4fc4-ba4a-78cd8a76ee6e" />
+<img src="https://github.com/user-attachments/assets/cc8cbd65-2bb8-4fc4-ba4a-78cd8a76ee6e" />
 
 Similarly, in the continuous rating task, the participants can use their keyboard or mouse cursor to report their subjective experience on a 1-D or 2-D scale continuously.
 
 ## Data Analysis Window
-<src="https://github.com/user-attachments/assets/7770a2a0-a4df-4c0c-a9a6-f608f8eacd4e" />
+<img src="https://github.com/user-attachments/assets/7770a2a0-a4df-4c0c-a9a6-f608f8eacd4e" />
 
 Finally, the ANDrate also integrates some common post-rating analysis options. To set up the pipeline, you should fill in the data import options and enable the analysis options you would like to perform. There are currently 5 options, including eye tracking, ISC, Consensus rating, consensus boundaries, and summary analysis. For more information, please see the tutorial paper.
 
