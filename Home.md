@@ -8,8 +8,11 @@ Then unzip the file, and open app.py with any IDE you like, then you are good to
 
 ## Configuration Window
 
-<img width="3449" height="2250" alt="Figure4" src="https://github.com/user-attachments/assets/63f66a2d-5518-4d98-9a1b-d956cfb513ed" />
+<img width="3449" height="2250" src="https://github.com/user-attachments/assets/7e499e02-d943-440d-a936-d59c70fd3407" />
 
+
+
+## Data Collection Window
 
 ## Data Analysis Window
 
