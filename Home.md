@@ -8,7 +8,7 @@ Then unzip the file, and open app.py with any IDE you like, then you are good to
 
 ## Configuration Window
 
-<img" src="https://github.com/user-attachments/assets/7e499e02-d943-440d-a936-d59c70fd3407" />
+<img src="https://github.com/user-attachments/assets/7e499e02-d943-440d-a936-d59c70fd3407" />
 
 
 
